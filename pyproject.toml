@@ -1,0 +1,18 @@
+[project]
+name = "reactive-terminal"
+version = "0.1.0"
+description = "Declarative, component-based terminal UI framework with AI dev tools monitoring"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+authors = [{ name = "reactive-terminal contributors" }]
+keywords = ["terminal", "tui", "reactive", "ai", "monitoring", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Topic :: Software Development :: User Interfaces",
+    "Topic :: System :: Monitoring",
+]
+
+[project.scripts]
+rt-demo = "demo:main"
